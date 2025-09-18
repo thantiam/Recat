@@ -2,15 +2,18 @@ import {
     AppBar,
     Toolbar,
     Typography,
+    Badge,
 } from "@mui/material";
 
 
 
 
-export default function Header() {
+export default function Header({ count }) {
      return <AppBar position="static" >
               <Toolbar>
-                <Typography>Todo</Typography>
+                <Badge badgeContent={ count } color="warning" >
+                     <Typography>Todo</Typography>
+                </Badge>
               </Toolbar>
             </AppBar>
 }

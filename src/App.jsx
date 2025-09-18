@@ -40,7 +40,7 @@ export default function App() {
               {/* <h1>REACT PROJECT FOR GITHUP</h1>
                  <p> Lists ({data.filter(data => !data.done).length}) </p> */}
 
-               <Header />  
+               <Header count={ data.filter(data => !data.done).length } />  
 
                <Container maxWidth="sm" sx={{ mt:4 }} >
                <Form add={add} />
